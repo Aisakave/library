@@ -1,0 +1,12 @@
+团队分工说明
+
+- 黄一凡：图形界面与交互（main.cpp），管理员登录与权限控制
+- 游佳灵：图书模块（Book、B_Data），文件读写与删除/查询
+- 饶紫晨：读者模块（Reader、R_Data），借阅记录与上限校验
+- 钟玉洁：测试与文档（README.txt、TEST_REPORT.txt、TEAM_ASSIGNMENT.txt）
+
+协作方式：
+- 统一代码风格与命名；
+- 通过 `book.txt`、`reader.txt` 验证数据持久化；
+- 测试覆盖添加/删除/借还/权限等核心路径。
+
